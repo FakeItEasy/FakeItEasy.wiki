@@ -31,3 +31,8 @@ Labels **P1**, **P2** and **P3** are used to assign priority to issues. If you f
 The labels **0 - Backlog**, **1 - Ready**, **2 - Working** and **3 - Done** are used by [[Huboard]] to manage the workflow of issues. Each label corresponds to a column in Huboard. The numeric prefix determines the column order.
 
 The communication between GitHub and Huboard is two-way. If you manually assign one of these labels to an issue in GitHub then the issue will move to the appropriate column in Huboard. If you move an issue to a column in Huboard then the appropriate label will be added to the issue in GitHub (and the label for the previous column will be removed).
+
+* **0 - Backlog** - cannot yet be worked on because it requires further discussion or spiking, is dependent on another unresolved issue, etc.
+* **1 - Ready** - ready to be worked on and anyone can indicate their intention to do so
+* **2 - Working** - currently being worked on (and assigned to someone)
+* **3 - Done** - the issue has been resolved and no further work is required
