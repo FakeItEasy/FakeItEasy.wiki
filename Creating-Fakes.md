@@ -31,7 +31,7 @@ var foo = A.Fake<FooClass>(x => x.WithArgumentsForConstructor(new object[] { "fo
 // Specifying additional interfaces to be implemented. Among other uses,
 // this can help when a fake skips members because they have been 
 // explicitly implemented on the class being faked.
-var foo = A.Fake<FooClass>(x => x.Implements(typeof(IFoo));
+var foo = A.Fake<FooClass>(x => x.Implements(typeof(IFoo)));
 // also, starting in FakeItEasy 2.0:
 var foo = A.Fake<FooClass>(x => x.Implements<IFoo>());
 
