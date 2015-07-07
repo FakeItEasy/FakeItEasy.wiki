@@ -27,7 +27,7 @@ namespace FakeItEasyQuickstart
 
             // asserting uses the exact same syntax as when configuring calls—
             // no need to learn another syntax
-            A.CallTo(() => shop.BuyCandy(lollipop)).MustHaveHappened();        }
+            A.CallTo(() => shop.BuyCandy(lollipop)).MustHaveHappened();
         }
     }
 }
