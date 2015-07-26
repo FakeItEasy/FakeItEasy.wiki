@@ -34,6 +34,9 @@ Note that all fixed and planned issues in 2.0 can be found on the [2.0.0 milesto
 
 * Fakes' methods act the same during fake creation as after. They return the same results, calls to them show up in `MustHaveHappened`, and they are subject to configuration during fake construction via [[fake creation options|Creating-Fakes#options]] or user-supplied fake configurators implementing `IFakeConfigurator`. ([#371](https://github.com/FakeItEasy/FakeItEasy/issues/371))
 
+* Fake creation options now have more predictable interactions([#467](https://github.com/FakeItEasy/FakeItEasy/issues/467)):
+    * `WithAdditionalAttributes` stacks instead of overriding previous calls
+    * `Wrapping` overrides `CallsBaseMethods`, `Strict`, and `ConfigureFake`, on the principle of "last action in wins"
 * Fake creation option `OnFakeCreated` has been renamed to `ConfigureFake` to reflect that its effects are active during fake creation ([#454](https://github.com/FakeItEasy/FakeItEasy/issues/454))
 
 * Moved `ArgumentCollection`, `IRepeatSpecification`, `Raise` to `FakeItEasy.Configuration` namespace. There should be no need to access these except as return values from API methods. ([#432](https://github.com/FakeItEasy/FakeItEasy/issues/432))
@@ -54,4 +57,5 @@ Note that all fixed and planned issues in 2.0 can be found on the [2.0.0 milesto
 * Can now raise events of arbitrary delegate type. ([#30](https://github.com/FakeItEasy/FakeItEasy/issues/30))
 * Dummy `Lazy<T>` values now default to having a value (which is a Dummy of type `T`). ([#358](https://github.com/FakeItEasy/FakeItEasy/issues/358))
 * `Implements` now has a generic overload: `Implements<IAmAnInterface>()`. ([#470](https://github.com/FakeItEasy/FakeItEasy/issues/470))
-* Better threadsafety when using `That.Matches` or `Ignored` argument constraints - ([#476](https://github.com/FakeItEasy/FakeItEasy/issues/476))
+* Better threadsafety when using `That.Matches` or `Ignored` argument constraints. ([#476](https://github.com/FakeItEasy/FakeItEasy/issues/476))
+* Better threadsafety for `ArgumentValueFormatter `. ([#500](https://github.com/FakeItEasy/FakeItEasy/issues/500))
