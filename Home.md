@@ -1,4 +1,4 @@
-There's a room on Jabbr at https://jabbr.net/#/rooms/fakeiteasy. Feel free to ask questions about FakeItEasy and its usage
+Get more help at the [official FakeItEasy website](https://fakeiteasy.github.io/).
 
 * [[Quickstart]]
 * [[Changes in version 2.0]]
