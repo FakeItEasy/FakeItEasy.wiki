@@ -60,3 +60,4 @@ Note that all fixed and planned issues in 2.0 can be found on the [2.0.0 milesto
 * `Implements` now has a generic overload: `Implements<IAmAnInterface>()`. ([#470](https://github.com/FakeItEasy/FakeItEasy/issues/470))
 * Better threadsafety when using `That.Matches` or `Ignored` argument constraints. ([#476](https://github.com/FakeItEasy/FakeItEasy/issues/476))
 * Better threadsafety for `ArgumentValueFormatter `. ([#500](https://github.com/FakeItEasy/FakeItEasy/issues/500))
+* The `Implements` fake creation option throws an exception when passed a non-interface. ([#462](https://github.com/FakeItEasy/FakeItEasy/issues/462))
