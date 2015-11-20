@@ -35,8 +35,8 @@ When FakeItEasy needs to access a Dummy of type `T`, it tries a number of approa
 
 1. see if there's a user-supplied [[custom Dummy creation]] mechanism for `T`
 1. if `T` is `Task`, the returned Dummy will be an actual `Task` that completes immediately<sup>1</sup>
-1. if `T` is `Task<TResult>`, the returned Dummy will be an actual `Task<TResult>` that completes immediately<sup>1</sup>. Its `Result` property returns a Dummy
-1. if `T` is a `Lazy<TValue>`, the returned Dummy will be an actual `Lazy<TValue>` whose `Value` is a Dummy of type `TValue`<sup>2</sup>
+1. if `T` is `Task<TResult>`, and it's possible to create a Dummy `TResult`, the returned Dummy will be an actual `Task<TResult>` that completes immediately<sup>1</sup> and whose `Result` is a Dummy of type `TResult`.
+1. if `T` is a `Lazy<TValue>`, and it's possible to create a Dummy `TValue`, the returned Dummy will be an actual `Lazy<TValue>` whose `Value` is a Dummy of type `TValue`<sup>2</sup>
 1. if `T` is [[fakeable|What can be faked]], the Dummy will be a Fake `T`
 1. if `T` is a value type, the Dummy will be a `T` created via `Activator.CreateInstance`
 1. if nothing above matched, then `T` is a class. Loop over all its constructors in _descending order of argument list length_.  
