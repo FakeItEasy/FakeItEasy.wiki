@@ -46,7 +46,9 @@ Note that all fixed and planned issues in 2.0 can be found on the [2.0.0 milesto
 * `Any`, and `Configure` types. Also the `FakeItEasy.ExtensionSyntax` namespace, which provided `fake.Configure().CallsTo(…)`, `fake.CallsTo(…)`. Use `A.CallTo(…)` instead. ([#408](https://github.com/FakeItEasy/FakeItEasy/issues/408), [#410](https://github.com/FakeItEasy/FakeItEasy/issues/410))
 * static methods `A.Equals`, `A.ReferenceEquals`, `Fake.Equals`, `Fake.ReferenceEquals`. Use corresponding methods on `object` instead. ([#425](https://github.com/FakeItEasy/FakeItEasy/issues/425))
 * `ArgumentCollection.Empty` (and class's constructors), `ITypeCatalogue`, `TypeCatalogue`, `FakeManager.Factory` and `FakeManager`'s constructor, `ICallCollectionAndCallMatcherAccessor`, `ICallMatcher`, `ICallMatcherAccessor`, `ProxyGeneratorResult`. All known uses for these were internal to the library. ([#428](https://github.com/FakeItEasy/FakeItEasy/issues/428))
-* `IFakeObjectCallRuleWithDescription`. No known uses. ([#410](https://github.com/FakeItEasy/FakeItEasy/issues/410)) 
+* `IFakeObjectCallRuleWithDescription`. No known uses. ([#410](https://github.com/FakeItEasy/FakeItEasy/issues/410))
+* `ConditionalWeakTable`, `InheritedExportAttribute`, `ImportManyAttribute`, and `Tuple` classes, as well as the 
+`Zip` and `FirstFromEachKey` enumerable extension methods. These were always intended for internal use only. ([#565](https://github.com/FakeItEasy/FakeItEasy/issues/565))
 * Silverlight, Windows8, and Windows8.1 support has been discontinued. ([#507](https://github.com/FakeItEasy/FakeItEasy/issues/507))
 
 ### Fixed
