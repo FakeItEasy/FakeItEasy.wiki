@@ -55,6 +55,7 @@ Note that all fixed and planned issues in 2.0 can be found on the [2.0.0 milesto
 * Improved exception thrown when fake's base's constructor fails. ([#367](https://github.com/FakeItEasy/FakeItEasy/issues/367))
 * Returning the same object on subsequent auto-property `get`s even when the property type is not fakeable - ([#312](https://github.com/FakeItEasy/FakeItEasy/issues/312))
 * No longer throwing `NullReferenceException` when trying to fake a non-virtual generic method method - ([#480](https://github.com/FakeItEasy/FakeItEasy/issues/480))
+* No longer attempting to load Bootstrapper from dynamic assemblies - ([#561](https://github.com/FakeItEasy/FakeItEasy/issues/561))
 
 ### New
 * Can now raise events of arbitrary delegate type. ([#30](https://github.com/FakeItEasy/FakeItEasy/issues/30))
