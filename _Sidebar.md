@@ -43,7 +43,7 @@
 
 ### [[Contributors|Contributing]]
 * [[Issue labels]]
-* [[Huboard]]
+* [[Waffle]]
 * [[Milestones]]
 
 ***
