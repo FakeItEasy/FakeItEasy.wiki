@@ -1,4 +1,4 @@
-We use [Waffle](https://waffle.io/FakeItEasy/FakeItEasy) for a Kanban style view of the issues and their progress. The FakeItEasy owners will move the issues across the board as they progress, which also updates the [[workflow labels|Issue-labels#workflow]] accordingly).
+We use [Waffle](https://waffle.io/FakeItEasy/FakeItEasy) for a Kanban style view of the issues and their progress. The FakeItEasy owners will move the issues across the board as they progress.
 
 ### Columns
 
@@ -7,7 +7,7 @@ We use [Waffle](https://waffle.io/FakeItEasy/FakeItEasy) for a Kanban style view
 * **In Progress** - the issue is currently being worked on.
 * **Done** - work has finished on the issue and it can be closed. In the case of a code change, this means the work has been merged to master and the functionality is complete. In the case of a question, the question has been answered and the user asking the question has acknowledged it. Other issues types as appropriate.
 
-The columns **Ready** and **In Progress** correspond to the labels of the same names. The communication between GitHub and Waffle is two-way.
+The columns **Ready** and **In Progress** correspond to the [[workflow labels|Issue-labels#workflow]] of the same names. The communication between GitHub and Waffle is two-way.
 
 In GitHub, if you assign one of these labels to an issue, the issue will move to the appropriate column in Waffle. If you remove one these labels from an open issue, the issue will be moved to the "Backlog" column. If you close an issue, the issue will move to the "Done" column. If you reopen an issue, it will move to the "Backlog" column.
 
