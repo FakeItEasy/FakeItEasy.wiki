@@ -28,4 +28,4 @@ Labels **P1**, **P2** and **P3** are used to assign priority to issues. If you f
 * **P3** - the issue has value but is considered to be less beneficial than issues currently assigned P2. Issues may be selectively promoted from P3 to P2 when there are very few open P2 issues.
 
 ### Workflow
-The labels **Ready** and **Working** are used by [[Waffle]] to manage the workflow of issues.
+The labels **ready** and **in-progress** are used by [[Waffle]] to manage the workflow of issues.
