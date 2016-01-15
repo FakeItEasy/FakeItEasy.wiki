@@ -3,6 +3,23 @@ Generally we release a new version when the mood strikes us. Maybe when a signif
 
 Each production-ready release (basically not a beta) has associated with it a [GitHub Release](https://github.com/FakeItEasy/FakeItEasy/releases), a [Milestone](https://github.com/FakeItEasy/FakeItEasy/milestones), and a "Release Issue" which serves as a checklist for the release procedure. The GitHub Release, Milestone, and Issue for the next release are all created by targets in the `rakefile.rb` while releasing the current version of FakeItEasy.
 
-## GitHub Release
-The GitHub Release serves as an important public record of what went into the release. Generally this will be a list of fixed issues as well as thanks to any community members who've contributed (code, documentation, issues, significant discussion, whatever) to the release. It should be kept in "Draft" mode until the new package is released. We prefer to update the description of the Release as public-facing issues (e.g. bug fixes, features, or changes, but not refactoring or build improvements) are fixed and ready to be released in the next package. The body of the release will eventually become the release notes for the NuGet package.
+## Release Notes
+We maintain release notes as the text of the GitHub Release, which is kept in "Draft" mode until the new packages is released. The text will be a list of fixed issues as well as thanks to any community members who've contributed (code, documentation, issues, significant discussion, whatever) to the release. Try to update the description of the Release as public-facing issues (e.g. bug fixes, features, or changes, but not refactoring or build improvements) are fixed and ready to be released in the next package. In addition to becoming visible to the public once released, the text will be copied to the NuGet package's release notes.
 
+## Pre-production (beta) releases
+
+We infrequently issue pre-production releases. Notable exceptions are when a particularly hard to reproduce bug has been reported and we want to distribute a fix for user testing, or in preparation for a long-running major release. To date the only example of the latter is the 2.0.0 release.
+
+The release process for the pre-production versions is a much lighter version of the procedure for releasing a production version:
+
+- run code analysis in VS in *Release* mode and address violations (send a regular PR which must be merged before continuing)
+- check draft production release in [GitHub UI](https://github.com/FakeItEasy/FakeItEasy/releases). Update the release notes with recent changes, separating by pre-production version
+- if necessary, change `VERSION_SUFFIX` on [CI Server](http://teamcity.codebetter.com/admin/editBuildParams.html?id=buildType:bt929)
+      to appropriate "-beta123" or similar and initiate a build
+- check build
+- push NuGet package
+- copy release notes from GitHub release to NuGet
+- de-list superseded NuGet packages if present
+- tweet, mentioning contributors
+- post tweet in JabbR ([fakeiteasy][1] and [general-chat][2]) and Gitter ([FakeItEasy/FakeItEasy][3])
+- post links to the NuGet and GitHub release in each issue in this milestone, with thanks to contributors
