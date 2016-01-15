@@ -3,10 +3,10 @@ Generally we release a new version when the mood strikes us. Maybe when a signif
 
 Each production-ready release (basically not a beta) has associated with it a [GitHub Release](https://github.com/FakeItEasy/FakeItEasy/releases), a [Milestone](https://github.com/FakeItEasy/FakeItEasy/milestones), and a "Release Issue" which serves as a checklist for the release procedure. The GitHub Release, Milestone, and Issue for the next release are all created by targets in the `rakefile.rb` while releasing the current version of FakeItEasy.
 
-## Release Notes
+### Release Notes
 We maintain release notes as the text of the GitHub Release, which is kept in "Draft" mode until the new packages is released. The text will be a list of fixed issues as well as thanks to any community members who've contributed (code, documentation, issues, significant discussion, whatever) to the release. Try to update the description of the Release as public-facing issues (e.g. bug fixes, features, or changes, but not refactoring or build improvements) are fixed and ready to be released in the next package. In addition to becoming visible to the public once released, the text will be copied to the NuGet package's release notes.
 
-## Pre-production (beta) releases
+### Pre-production (beta) releases
 
 We infrequently issue pre-production releases. Notable exceptions are when a particularly hard to reproduce bug has been reported and we want to distribute a fix for user testing, or in preparation for a long-running major release. A notable example of the latter is the [2.0.0 release](https://github.com/FakeItEasy/FakeItEasy/issues/336).
 
