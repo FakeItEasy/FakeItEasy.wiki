@@ -52,4 +52,4 @@
 * [[Contributor relations]]
 * [[Managing issues]]
 * [[Managing pull requests]]
-* [[Managing releases]
+* [[Managing releases]]
