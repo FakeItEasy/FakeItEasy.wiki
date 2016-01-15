@@ -8,7 +8,7 @@ We maintain release notes as the text of the GitHub Release, which is kept in "D
 
 ## Pre-production (beta) releases
 
-We infrequently issue pre-production releases. Notable exceptions are when a particularly hard to reproduce bug has been reported and we want to distribute a fix for user testing, or in preparation for a long-running major release. To date the only example of the latter is the 2.0.0 release.
+We infrequently issue pre-production releases. Notable exceptions are when a particularly hard to reproduce bug has been reported and we want to distribute a fix for user testing, or in preparation for a long-running major release. A notable example of the latter is the [2.0.0 release](https://github.com/FakeItEasy/FakeItEasy/issues/336).
 
 The release process for the pre-production versions is a much lighter version of the procedure for releasing a production version:
 
@@ -23,3 +23,7 @@ The release process for the pre-production versions is a much lighter version of
 - tweet, mentioning contributors
 - post tweet in JabbR ([fakeiteasy][1] and [general-chat][2]) and Gitter ([FakeItEasy/FakeItEasy][3])
 - post links to the NuGet and GitHub release in each issue in this milestone, with thanks to contributors
+
+[1]: https://jabbr.net/#/rooms/fakeiteasy
+[2]: https://jabbr.net/#/rooms/general-chat
+[3]: https://gitter.im/FakeItEasy/FakeItEasy
