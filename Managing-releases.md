@@ -13,7 +13,8 @@ We infrequently issue pre-production releases. Notable exceptions are when a par
 The release process for the pre-production versions is a much lighter version of the procedure for releasing a production version:
 
 - run code analysis in VS in *Release* mode and address violations (send a regular PR which must be merged before continuing)
-- check draft production release in [GitHub UI](https://github.com/FakeItEasy/FakeItEasy/releases). Update the release notes with recent changes, separating by pre-production version
+- check draft production release in [GitHub UI](https://github.com/FakeItEasy/FakeItEasy/releases). Update the release notes with recent changes, separating by pre-production version.
+    - consolidate the notes, removing mention of the pre-production versions, when releasing the production version
 - if necessary, change `VERSION_SUFFIX` on [CI Server](http://teamcity.codebetter.com/admin/editBuildParams.html?id=buildType:bt929)
       to appropriate "-beta123" or similar and initiate a build
 - check build
