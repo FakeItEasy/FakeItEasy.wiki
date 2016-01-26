@@ -24,6 +24,7 @@ The release process for the pre-production versions is a much lighter version of
 - tweet, mentioning contributors
 - post tweet in JabbR ([fakeiteasy][1] and [general-chat][2]) and Gitter ([FakeItEasy/FakeItEasy][3])
 - post links to the NuGet and GitHub release in each issue in this milestone, with thanks to contributors
+- tag the build. Production releases don't need this step because GitHub takes care of it. For this, just add the tag in your local clone and push to GitHub (perhaps the only time we _push_ a change upstream)
 
 [1]: https://jabbr.net/#/rooms/fakeiteasy
 [2]: https://jabbr.net/#/rooms/general-chat
