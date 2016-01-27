@@ -24,6 +24,7 @@
 * [[Strict fakes]]
 * [[Dummies]]
     * [[Custom Dummy Creation]]
+* [[Implicit Creation Options]]
 * [[Formatting Argument Values]]
 * [[Scanning for Extension Points]]
 * [[Bootstrapper]]
