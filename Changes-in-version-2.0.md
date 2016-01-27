@@ -40,6 +40,7 @@ Note that all fixed and planned issues in 2.0 can be found on the [2.0.0 milesto
 * Fake creation option `OnFakeCreated` has been renamed to `ConfigureFake` to reflect that its effects are active during fake creation ([#454](https://github.com/FakeItEasy/FakeItEasy/issues/454))
 
 * Moved `ArgumentCollection`, `IRepeatSpecification`, `Raise` to `FakeItEasy.Configuration` namespace. There should be no need to access these except as return values from API methods. ([#432](https://github.com/FakeItEasy/FakeItEasy/issues/432))
+* Old `IFakeOptionsBuilder` interface now named `IFakeOptions`. New `IFakeOptionsBuilder` interface was created to provide implicit fake creation - ([#520](https://github.com/FakeItEasy/FakeItEasy/issues/520), [#461](https://github.com/FakeItEasy/FakeItEasy/issues/461))
 
 ### Removed from public API
 * `Now` and `Go`, formerly used when raising events. ([#30](https://github.com/FakeItEasy/FakeItEasy/issues/30))
@@ -51,7 +52,6 @@ Note that all fixed and planned issues in 2.0 can be found on the [2.0.0 milesto
 `Zip` and `FirstFromEachKey` enumerable extension methods. These were always intended for internal use only. ([#565](https://github.com/FakeItEasy/FakeItEasy/issues/565))
 * Silverlight, Windows8, and Windows8.1 support has been discontinued. ([#507](https://github.com/FakeItEasy/FakeItEasy/issues/507))
 * unconfigured get properties now return a Dummy, rather than trying to make a Fake first. This matches unconfigured methods' behaviour. ([#156](https://github.com/FakeItEasy/FakeItEasy/issues/156)
-* Old `IFakeOptionsBuilder` interface now named `IFakeOptions`. New `IFakeOptionsBuilder` interface was created to provide implicit fake creation - ([#520](https://github.com/FakeItEasy/FakeItEasy/issues/520), [#461](https://github.com/FakeItEasy/FakeItEasy/issues/461))
 
 ### Fixed
 * Improved exception thrown when fake's base's constructor fails. ([#367](https://github.com/FakeItEasy/FakeItEasy/issues/367))
