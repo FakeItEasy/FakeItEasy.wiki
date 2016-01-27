@@ -50,6 +50,8 @@ Note that all fixed and planned issues in 2.0 can be found on the [2.0.0 milesto
 * `ConditionalWeakTable`, `InheritedExportAttribute`, `ImportManyAttribute`, and `Tuple` classes, as well as the 
 `Zip` and `FirstFromEachKey` enumerable extension methods. These were always intended for internal use only. ([#565](https://github.com/FakeItEasy/FakeItEasy/issues/565))
 * Silverlight, Windows8, and Windows8.1 support has been discontinued. ([#507](https://github.com/FakeItEasy/FakeItEasy/issues/507))
+* unconfigured get properties now return a Dummy, rather than trying to make a Fake first. This matches unconfigured methods' behaviour. ([#156](https://github.com/FakeItEasy/FakeItEasy/issues/156)
+* Old `IFakeOptionsBuilder` interface now named `IFakeOptions`. New `IFakeOptionsBuilder` interface was created to provide implicit fake creation - ([#520](https://github.com/FakeItEasy/FakeItEasy/issues/520), [#461](https://github.com/FakeItEasy/FakeItEasy/issues/461))
 
 ### Fixed
 * Improved exception thrown when fake's base's constructor fails. ([#367](https://github.com/FakeItEasy/FakeItEasy/issues/367))
@@ -64,3 +66,4 @@ Note that all fixed and planned issues in 2.0 can be found on the [2.0.0 milesto
 * Better threadsafety when using `That.Matches` or `Ignored` argument constraints. ([#476](https://github.com/FakeItEasy/FakeItEasy/issues/476))
 * Better threadsafety for `ArgumentValueFormatter `. ([#500](https://github.com/FakeItEasy/FakeItEasy/issues/500))
 * The `Implements` fake creation option throws an exception when passed a non-interface. ([#462](https://github.com/FakeItEasy/FakeItEasy/issues/462))
+* Redefining a rule's behavior throws an informative error - ([#534](https://github.com/FakeItEasy/FakeItEasy/issues/534))
