@@ -3,8 +3,8 @@ On initialization, essentially as soon as a FakeItEasy type is accessed, FakeItE
 There are currently three kinds of extension points defined:
 
 * [[Custom Dummy Creation]] rules,
-* [[Argument Value Formatters|Formatting Argument Values]], and
-* Fake Configurators
+* [[Implicit Creation Options]], and
+* [[Argument Value Formatters|Formatting Argument Values]]
 
 Please see their individual documentation to learn how each of these is used.
 
