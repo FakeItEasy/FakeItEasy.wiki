@@ -24,6 +24,7 @@ Get more help at the [official FakeItEasy website](https://fakeiteasy.github.io/
 * [[Strict fakes]]
 * [[Dummies]]
     * [[Custom Dummy Creation]]
+* [[Implicit Creation Options]]
 * [[Formatting Argument Values]]
 * [[Scanning for Extension Points]]
 * [[Bootstrapper]]
