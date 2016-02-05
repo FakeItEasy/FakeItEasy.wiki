@@ -22,17 +22,19 @@ Note that all fixed and planned issues in 2.0 can be found on the [2.0.0 milesto
   ```c#
   bool CanCreate(Type);
   object Create(Type);
-  int Priority {get}; 
+  Priority Priority {get}; 
   ```
-* `IFakeConfigurator` is more flexible, and can configure more Fake types from a single factory type. The interface has changed as well ([#402](https://github.com/FakeItEasy/FakeItEasy/issues/402)):
+* `IFakeOptionsBuilder` replaces `IFakeConfigurator`. It is more flexible, and implementations can build options for multiple types of fakes. The interface has changed as well, allowing any of the [[fake creation options|Creating-Fakes#explicit-creation-options]] to be applied implicitly. ([#402](https://github.com/FakeItEasy/FakeItEasy/issues/402), [#520](https://github.com/FakeItEasy/FakeItEasy/issues/520)):
 
   ```c#
-  int Priority { get; }
-  bool CanConfigureFakeOfType(Type type);
-  void ConfigureFake(object fakeObject);
+  Priority Priority { get; }
+  bool CanBuildOptionsForFakeOfType(Type type);
+  void BuildOptions(Type typeOfFake, IFakeOptions options);
   ```   
 
-* Fakes' methods act the same during fake creation as after. They return the same results, calls to them show up in `MustHaveHappened`, and they are subject to configuration during fake construction via [[fake creation options|Creating-Fakes#options]] or user-supplied fake configurators implementing `IFakeConfigurator`. ([#371](https://github.com/FakeItEasy/FakeItEasy/issues/371))
+* `IArgumentValueFormatter`, `IDummyFactory`, and `IFakeOptionsBuilder` have all had their `Priority` member changed to be a new type, `Priority`, which can only be constructed with values `0`&ndash;`255`, with a special member `Priority.Default` equivalent to a priority of `0`.
+
+* Fakes' methods act the same during fake creation as after. They return the same results, calls to them show up in `MustHaveHappened`, and they are subject to configuration during fake construction via [[fake creation options|Creating-Fakes#explicit-creation-options]] or user-supplied fake configurators implementing `IFakeConfigurator`. ([#371](https://github.com/FakeItEasy/FakeItEasy/issues/371))
 
 * Fake creation options now have more predictable interactions([#467](https://github.com/FakeItEasy/FakeItEasy/issues/467)):
     * `WithAdditionalAttributes` stacks instead of overriding previous calls
@@ -41,6 +43,8 @@ Note that all fixed and planned issues in 2.0 can be found on the [2.0.0 milesto
 
 * Moved `ArgumentCollection`, `IRepeatSpecification`, `Raise` to `FakeItEasy.Configuration` namespace. There should be no need to access these except as return values from API methods. ([#432](https://github.com/FakeItEasy/FakeItEasy/issues/432))
 * Old `IFakeOptionsBuilder` interface now named `IFakeOptions`. New `IFakeOptionsBuilder` interface was created to provide implicit fake creation - ([#520](https://github.com/FakeItEasy/FakeItEasy/issues/520), [#461](https://github.com/FakeItEasy/FakeItEasy/issues/461))
+* `IHideObjectMembers` API support interface moved to `FakeItEasy` namespace. ([#585](https://github.com/FakeItEasy/FakeItEasy/issues/585))
+* Unconfigured methods that return `Lazy` or `Task` of a non-Dummyable type now return a concrete `Lazy` or `Task` of the default value for the parameterized type, instead of a Fake `Lazy` or `Task`. ([#560](https://github.com/FakeItEasy/FakeItEasy/issues/560))
 
 ### Removed from public API
 * `Now` and `Go`, formerly used when raising events. ([#30](https://github.com/FakeItEasy/FakeItEasy/issues/30))
@@ -67,3 +71,4 @@ Note that all fixed and planned issues in 2.0 can be found on the [2.0.0 milesto
 * Better threadsafety for `ArgumentValueFormatter `. ([#500](https://github.com/FakeItEasy/FakeItEasy/issues/500))
 * The `Implements` fake creation option throws an exception when passed a non-interface. ([#462](https://github.com/FakeItEasy/FakeItEasy/issues/462))
 * Redefining a rule's behavior throws an informative error - ([#534](https://github.com/FakeItEasy/FakeItEasy/issues/534))
+* `That` and `IFakeOptions<T>` hide members inherited from object, making for a better fluent syntax. ([#580](https://github.com/FakeItEasy/FakeItEasy/issues/580), [#583](https://github.com/FakeItEasy/FakeItEasy/issues/583))
