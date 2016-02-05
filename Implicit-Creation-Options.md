@@ -30,7 +30,7 @@ public interface IFakeOptionsBuilder
 {
     bool CanBuildOptionsForFakeOfType(Type type);
     void BuildOptions(Type typeOfFake, IFakeOptions options);
-    int Priority { get; }
+    Priority Priority { get; }
 }
 ```
 
@@ -53,7 +53,7 @@ class MakeEverythingStrictOptionsBuilder: IFakeOptionsBuilder
 
     public int Priority
     {
-        get { return 0; }
+        get { Priority.Default; } // equivalent to value 0
     }
 }
 ```
