@@ -21,11 +21,11 @@ public interface IDummyFactory
 {
     bool CanCreate(Type type);
     object Create(Type type);
-    int Priority { get; }
+    Priority Priority { get; }
 }
 ```
 
-When FakeItEasy tries to create a Dummy, it looks at all known `IDummyFactory` implementations for which `CanCreate` returns `true`. If multiple impementations match, the one with the highest `Priority`is used.
+When FakeItEasy tries to create a Dummy, it looks at all known `IDummyFactory` implementations for which `CanCreate` returns `true`. If multiple implementations match, the one with the highest `Priority`is used.
 
 If all that's needed is a Dummy Factory that creates a single, explicit type, extending `abstract class DummyFactory<T>: IDummyFactory` is preferred. It provides default implementations of `Priority` and `CanCreate` (although they can be overridden if needed). If you want to provide Dummies for a variety of types, you may prefer to extend `IDummyFactory` directly. For example, if you wanted all Dummy `IEnumerable<T>`s to be `SortedSet<T>`s, you might write something like this:
 
@@ -50,9 +50,9 @@ class DummyEnumerableFactory: IDummyFactory
         return enumerableType.GetConstructor(new Type[0]).Invoke(null);
     }
 
-    public int Priority
+    public Priority Priority
     {
-        get { return 0; }
+        get { return Priority.Default; }
     }
 }
 ```
