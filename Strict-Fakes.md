@@ -1,6 +1,6 @@
 [[By default|Default fake behavior]], FakeItEasy's fakes support what is sometimes called "loose mocking". This means that calls to any of the fake's members are allowed, even if they haven't been configured.
 
-However, FakeItEasy also supports strict fakes, in which all calls to unconfigured members are rejected, throwing an `ExpectationException`. Strict fakes are created by supplying an `Action<IFakeOptionsBuilder<T>>` at creation time. The options builder should invoke the `Strict` method:
+However, FakeItEasy also supports strict fakes, in which all calls to unconfigured members are rejected, throwing an `ExpectationException`. Strict fakes are created by supplying a [[creation option|Creating Fakes#explicit-creation-options]]:
 
 ```csharp
 var foo = A.Fake<IFoo>(x => x.Strict());
