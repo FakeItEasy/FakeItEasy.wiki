@@ -11,7 +11,7 @@ Configuring a method to call its base method only makes sense if the method is a
 
 ## Configuring all methods at once
 
-Perhaps you want to have nearly of a fake's (fakeable) methods defer to the original implementation. Rather than using `CallsBaseMethod` a dozen times, the [[fake creation option|Creating Fakes#options]] `CallsBaseMethods` can do all the work at once:
+Perhaps you want to have nearly of a fake's (fakeable) methods defer to the original implementation. Rather than using `CallsBaseMethod` a dozen times, the [[fake creation option|Creating Fakes#explicit-creation-options]] `CallsBaseMethods` can do all the work at once:
 
 ```csharp
 var fakeShop = A.Fake<CandyShop>(options => options.CallsBaseMethods());
