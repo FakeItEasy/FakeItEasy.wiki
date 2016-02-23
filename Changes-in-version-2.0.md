@@ -45,6 +45,7 @@ Note that all fixed and planned issues in 2.0 can be found on the [2.0.0 milesto
 * Old `IFakeOptionsBuilder` interface now named `IFakeOptions`. New `IFakeOptionsBuilder` interface was created to provide implicit fake creation - ([#520](https://github.com/FakeItEasy/FakeItEasy/issues/520), [#461](https://github.com/FakeItEasy/FakeItEasy/issues/461))
 * `IHideObjectMembers` API support interface moved to `FakeItEasy` namespace. ([#585](https://github.com/FakeItEasy/FakeItEasy/issues/585))
 * Unconfigured methods that return `Lazy` or `Task` of a non-Dummyable type now return a concrete `Lazy` or `Task` of the default value for the parameterized type, instead of a Fake `Lazy` or `Task`. ([#560](https://github.com/FakeItEasy/FakeItEasy/issues/560))
+* Unconfigured get properties now return a Dummy, rather than trying to make a Fake first. This matches unconfigured methods' behaviour. ([#156](https://github.com/FakeItEasy/FakeItEasy/issues/156))
 
 ### Removed from public API
 * `Now` and `Go`, formerly used when raising events. ([#30](https://github.com/FakeItEasy/FakeItEasy/issues/30))
@@ -55,7 +56,7 @@ Note that all fixed and planned issues in 2.0 can be found on the [2.0.0 milesto
 * `ConditionalWeakTable`, `InheritedExportAttribute`, `ImportManyAttribute`, and `Tuple` classes, as well as the 
 `Zip` and `FirstFromEachKey` enumerable extension methods. These were always intended for internal use only. ([#565](https://github.com/FakeItEasy/FakeItEasy/issues/565))
 * Silverlight, Windows8, and Windows8.1 support has been discontinued. ([#507](https://github.com/FakeItEasy/FakeItEasy/issues/507))
-* unconfigured get properties now return a Dummy, rather than trying to make a Fake first. This matches unconfigured methods' behaviour. ([#156](https://github.com/FakeItEasy/FakeItEasy/issues/156)
+* `IFakeObjectContainer`, `IFakeObjectOptionsBuilder`, `DelegateFakeObjectContainer`, `DynamicContainer`, `NullFakeObjectContainer`, and Fake Scope creation methods that allowed the user to supply a `IFakeObjectContainer`. ([#603](https://github.com/FakeItEasy/FakeItEasy/issues/603))
 
 ### Fixed
 * Improved exception thrown when fake's base's constructor fails. ([#367](https://github.com/FakeItEasy/FakeItEasy/issues/367))
