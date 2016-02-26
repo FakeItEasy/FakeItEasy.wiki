@@ -73,4 +73,4 @@ Note that all fixed and planned issues in 2.0 can be found on the [2.0.0 milesto
 * The `Implements` fake creation option throws an exception when passed a non-interface. ([#462](https://github.com/FakeItEasy/FakeItEasy/issues/462))
 * Redefining a rule's behavior throws an informative error - ([#534](https://github.com/FakeItEasy/FakeItEasy/issues/534))
 * `That` and `IFakeOptions<T>` hide members inherited from object, making for a better fluent syntax. ([#580](https://github.com/FakeItEasy/FakeItEasy/issues/580), [#583](https://github.com/FakeItEasy/FakeItEasy/issues/583))
-* `A<T>.That`, `A<T>.Ignored`, and `A<T>._`, throw an exception when invoked. - [#559](https://github.com/FakeItEasy/FakeItEasy/issues/559))
+* `A<T>.That`, `A<T>.Ignored`, and `A<T>._`, throw an exception when invoked outside of `A.CAllTo`. - ([#559](https://github.com/FakeItEasy/FakeItEasy/issues/559))
