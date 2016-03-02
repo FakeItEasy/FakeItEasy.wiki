@@ -74,3 +74,4 @@ Note that all fixed and planned issues in 2.0 can be found on the [2.0.0 milesto
 * Redefining a rule's behavior throws an informative error - ([#534](https://github.com/FakeItEasy/FakeItEasy/issues/534))
 * `That` and `IFakeOptions<T>` hide members inherited from object, making for a better fluent syntax. ([#580](https://github.com/FakeItEasy/FakeItEasy/issues/580), [#583](https://github.com/FakeItEasy/FakeItEasy/issues/583))
 * `A<T>.That`, `A<T>.Ignored`, and `A<T>._`, throw an exception when invoked outside of `A.CallTo`. ([#559](https://github.com/FakeItEasy/FakeItEasy/issues/559))
+* Fakes now record and assert received calls in a threadsafe manner. ([#600](https://github.com/FakeItEasy/FakeItEasy/issues/600))
