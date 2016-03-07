@@ -67,6 +67,7 @@ Note that all fixed and planned issues in 2.0 can be found on the [2.0.0 milesto
 `Zip` and `FirstFromEachKey` enumerable extension methods. These were always intended for internal use only. ([#565](https://github.com/FakeItEasy/FakeItEasy/issues/565))
 * Silverlight, Windows8, and Windows8.1 support has been discontinued. ([#507](https://github.com/FakeItEasy/FakeItEasy/issues/507))
 * `IFakeObjectContainer`, `IFakeObjectOptionsBuilder`, `DelegateFakeObjectContainer`, `DynamicContainer`, `NullFakeObjectContainer`, and Fake Scope creation methods that allowed the user to supply a `IFakeObjectContainer`. ([#603](https://github.com/FakeItEasy/FakeItEasy/issues/603))
+* `IFakeScope`, `Fake.CreateScope`. Fake Scopes are no longer supported. ([#604](https://github.com/FakeItEasy/FakeItEasy/issues/604))
 
 ### Fixed
 * Improved exception thrown when fake's base's constructor fails. ([#367](https://github.com/FakeItEasy/FakeItEasy/issues/367))
