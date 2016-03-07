@@ -48,6 +48,9 @@ var wrapped = new FooClass("foo", "bar");
 var foo = A.Fake<IFoo>(x => x.Wrapping(wrapped));
 ```
 
+##Implicit Creation Options
+Starting in FakeItEasy 2.0.0, [[implicit creation options|Implicit Creation Options]] are available, equivalent in power to the explicit creation options mentioned above.
+
 ##Unnatural fakes
 For those accustomed to [Moq](http://www.moqthis.com/) there is an alternative way of creating fakes through the "new Fake-syntax". The fake provides a fluent interface for configuring the faked object:
 
