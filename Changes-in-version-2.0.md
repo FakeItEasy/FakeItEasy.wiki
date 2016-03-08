@@ -46,7 +46,7 @@ Note that all fixed and planned issues in 2.0 can be found on the [2.0.0 milesto
 * `IHideObjectMembers` API support interface moved to `FakeItEasy` namespace. ([#585](https://github.com/FakeItEasy/FakeItEasy/issues/585))
 * Unconfigured methods that return `Lazy` or `Task` of a non-Dummyable type now return a concrete `Lazy` or `Task` of the default value for the parameterized type, instead of a Fake `Lazy` or `Task`. ([#560](https://github.com/FakeItEasy/FakeItEasy/issues/560))
 * Unconfigured get properties now return a Dummy, rather than trying to make a Fake first. This matches unconfigured methods' behaviour. ([#156](https://github.com/FakeItEasy/FakeItEasy/issues/156))
-* Ordered assertions are made using a new API. ([#602](https://github.com/FakeItEasy/FakeItEasy/issues/602)):  
+* [[Ordered assertions]] are made using a new API. ([#602](https://github.com/FakeItEasy/FakeItEasy/issues/602)):  
 
   ```c#
   var context = A.SequentialCallContext(); 
