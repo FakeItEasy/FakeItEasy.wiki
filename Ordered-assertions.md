@@ -6,7 +6,7 @@ In FakeItEasy you can assert that calls happened in a specific order on _more th
 
 #Details
 
-One area where ordered asserts are useful is when you need to test that a call to a fake has happened between two other calls creating a scope. This could be useful when dealing with transactions or units of work.
+One area where ordered asserts are useful is when you need to test that a call to a fake has happened between two other calls. This could be useful when dealing with transactions or units of work.
 
 ```csharp
 public interface IUnitOfWorkFactory
