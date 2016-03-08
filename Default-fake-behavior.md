@@ -8,12 +8,10 @@ When such a member is invoked on the fake, the original behavior will be invoked
 
 ## Overrideable members are faked
 
-When a method or property is declared on a faked interface, or is declared as abstract or virtual on a faked class, and the member is invoked on the fake, no action will be taken by the fake. It is as if the body of the member were empty. If the member has a return type (or is a get property), the default return value will depend on the type `T` of the member. *The actual rules for generating the return values are quite complicated*, but here are some sample behaviours:
+When a method or property is declared on a faked interface, or is declared as abstract or virtual on a faked class, and the member is invoked on the fake, no action will be taken by the fake. It is as if the body of the member were empty. If the member has a return type (or is a get property), the return value will depend on the type `T` of the member<sup>1</sup>:
 
-* if `T` is `string`, then `string.Empty` will be returned
-* if `T` is a `Task<TResult>`, then a `Task<TResult>` will be returned. Its `Result` property will return a value generated according its type. For example, a `Task<string>`'s `Result` property would return `string.Empty`
-* if `T` is not fakeable, then `default(T)` will be returned
-* if `T` is fakeable, then a **fake T** will be returned. This behavior is sometimes called *recursive fakes*
+* If `T` can be made into a [[Dummy|Dummies]], then a Dummy `T` will be returned. Note that this may be a Fake or an instance of a concrete, pre-existing type;
+* othewise, `default(T)` will be returned.
 
 ## Examples
 
@@ -54,3 +52,6 @@ public void Members_should_return_empty_string_default_or_fake_another_fake()
     Assert.AreEqual(default(Struct), fakeLibrary.StructFunction());
 }
 ```
+
+----
+1. In FakeItEasy 1.x or earlier, the rules were quite a bit more complicated, especially when the return type was Fakeable and could be made into a Dummy. If you are using 1.x or earlier, consider [upgrading now](https://nuget.org/packages/FakeItEasy/).
