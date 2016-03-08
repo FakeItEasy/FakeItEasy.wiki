@@ -1,8 +1,8 @@
+**Version 2.x** | [[Version 1.x|Ordered Assertions in 1.x]]
+
 The concept of ordered assertions is somewhat complex and nothing that should be used frequently but there are times when it's really needed.
 
 In FakeItEasy you can assert that calls happened in a specific order on _more than one_ fake object.
-
-Note that this feature is not available in the 1.0.* versions.
 
 #Details
 
@@ -40,7 +40,7 @@ public class Worker
 }
 ```
 
-In the following example we'll assert that the call to "usefulCollaborator.JustDoIt()" happened between the calls to BeginWork and the Dispose method of the returned unit of work.
+In the following example we'll assert that the call to `usefulCollaborator.JustDoIt()` happened between the calls to `BeginWork` and the `Dispose` method of the returned unit of work.
 
 ```csharp
 [Test]
@@ -56,27 +56,22 @@ public void Should_start_work_within_unit_of_work()
 
     var worker = new Worker(unitOfWorkFactory, usefulCollaborator);
 
-    using (var scope = Fake.CreateScope())
-    {
-        // Act
-        worker.JustDoIt();
+    // Act
+    worker.JustDoIt();
 
-        // Assert
-        using (scope.OrderedAssertions())
-        {
-            A.CallTo(() => unitOfWorkFactory.BeginWork()).MustHaveHappened();
-            A.CallTo(() => usefulCollaborator.JustDoIt()).MustHaveHappened();
-            A.CallTo(() => unitOfWork.Dispose()).MustHaveHappened();
-        }
-    }
+    // Assert
+    var sequentialCallContext = A.SequentialCallContext();
+    A.CallTo(() => unitOfWorkFactory.BeginWork()).MustHaveHappened().InOrder(sequentialCallContext);
+    A.CallTo(() => usefulCollaborator.JustDoIt()).MustHaveHappened().InOrder(sequentialCallContext);
+    A.CallTo(() => unitOfWork.Dispose()).MustHaveHappened().InOrder(sequentialCallContext);
 }
 ```
 
-In the test we need to create a "fake scope" that wraps the call to the tested class and the assertions. A fake scope is used to catch all the calls to any fake object within that scope (among other things).
+In the assertion phase of the test we need to create a "sequential call context" that records the order of the calls that it's examined while verifying that they occurred.
 
-Then to do the assertions we call the "OrderedAssertions" method on the scope, any assertion within this using statement will now need to have happened in the same order as the assertions are specified or the test will fail.
+Then to do the assertions we use the regular `MustHaveHappened` call, but chain on `InOrder(sequentialCallContext)` so the assertion verifies not only that that call happened, but that it occurred in the right order _relative other calls that have been asserted against the same sequential call context_.
 
-With the current implementation of the "Worker-class" the test will pass. But let's change the order of the calls in the "JustDoIt-method":
+With the current implementation of the `Worker` the test will pass. But let's change the order of the calls in `JustDoIt`:
 
 ```csharp
 public void JustDoIt()
