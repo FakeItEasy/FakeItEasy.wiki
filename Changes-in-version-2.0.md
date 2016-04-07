@@ -68,6 +68,7 @@ Note that all fixed and planned issues in 2.0 can be found on the [2.0.0 milesto
 * Silverlight, Windows8, and Windows8.1 support has been discontinued. ([#507](https://github.com/FakeItEasy/FakeItEasy/issues/507))
 * `IFakeObjectContainer`, `IFakeObjectOptionsBuilder`, `DelegateFakeObjectContainer`, `DynamicContainer`, `NullFakeObjectContainer`, and Fake Scope creation methods that allowed the user to supply a `IFakeObjectContainer`. ([#603](https://github.com/FakeItEasy/FakeItEasy/issues/603))
 * `IFakeScope`, `Fake.CreateScope`. Fake Scopes are no longer supported. ([#604](https://github.com/FakeItEasy/FakeItEasy/issues/604))
+* `NextCall` is not longer supported, and has been removed. As a result, `IInterceptedFakeObjectCall.DoNotRecordCall`, and `IWritableFakeObjectCall` provided no value and have been removed. ([#642](https://github.com/FakeItEasy/FakeItEasy/issues/642))
 
 ### Fixed
 * Improved exception thrown when fake's base's constructor fails. ([#367](https://github.com/FakeItEasy/FakeItEasy/issues/367))
