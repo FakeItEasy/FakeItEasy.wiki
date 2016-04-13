@@ -1,6 +1,6 @@
 ### Users
 
-* [[Quickstart]]
+* [Quickstart](http://fakeiteasy.readthedocs.org/en/latest/quickstart/#quickstart)
 * [[Changes in version 2.0]]
 * [Documentation](http://fakeiteasy.readthedocs.org/)
 
