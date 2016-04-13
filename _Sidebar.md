@@ -2,6 +2,7 @@
 
 * [[Quickstart]]
 * [[Changes in version 2.0]]
+* [Documentation](http://fakeiteasy.readthedocs.org/)
 
 ***
 
