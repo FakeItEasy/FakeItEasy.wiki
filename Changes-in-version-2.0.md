@@ -81,7 +81,7 @@ To avoid this, make `CustomEvent` an `EventHandler<CustomEventArgs>`.
 * Redefining a rule's behavior throws an informative error - ([#534](https://github.com/FakeItEasy/FakeItEasy/issues/534))
 * `That` and `IFakeOptions<T>` hide members inherited from `object`, making for a better fluent syntax. ([#580](https://github.com/FakeItEasy/FakeItEasy/issues/580), [#583](https://github.com/FakeItEasy/FakeItEasy/issues/583))
 * `A<T>.That`, `A<T>.Ignored`, and `A<T>._`, throw an exception when invoked outside of `A.CallTo`. ([#559](https://github.com/FakeItEasy/FakeItEasy/issues/559))
-
+* Use `A.CallToSet` with the a read-write property to [configure the setter](http://fakeiteasy.readthedocs.io/en/latest/specifying-a-call-to-configure/#specifying-a-call-to-a-property-setter). ([#175](https://github.com/FakeItEasy/FakeItEasy/issues/175))
 ### With special thanks for contributions to this release from:
 
 * Christian Merat - [cmerat](https://github.com/cmerat)
