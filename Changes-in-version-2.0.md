@@ -14,7 +14,7 @@ To avoid this, make `CustomEvent` an `EventHandler<CustomEventArgs>`.
 
 * Passing a null sender to `Raise.With` now raises an event with a null sender. Use `Raise.With(TEventArgs)` to raise with the Fake as the sender. ([#395](https://github.com/FakeItEasy/FakeItEasy/issues/395))
 * The old `IFakeOptionsBuilder` interface is now named `IFakeOptions`. A new `IFakeOptionsBuilder` interface was created to provide implicit fake creation -  ([#520](https://github.com/FakeItEasy/FakeItEasy/issues/520), [#461](https://github.com/FakeItEasy/FakeItEasy/issues/461))
-* `IFakeOptionsBuilder` replaces `IFakeConfigurator`. The latter is more flexible, and implementations can provide [implicit creation options](http://fakeiteasy.readthedocs.org/en/latest/implicit-creation-options/) for multiple types of fakes. The interface has changed as well, allowing any of the [fake creation options](http://fakeiteasy.readthedocs.org/en/latest/creating-fakes/#explicit-creation-options) to be applied implicitly. ([#402](https://github.com/FakeItEasy/FakeItEasy/issues/402), [#520](https://github.com/FakeItEasy/FakeItEasy/issues/520)):
+* `IFakeOptionsBuilder` replaces `IFakeConfigurator`. The latter is more flexible, and implementations can provide [implicit creation options](http://fakeiteasy.readthedocs.io/en/latest/implicit-creation-options/) for multiple types of fakes. The interface has changed as well, allowing any of the [fake creation options](http://fakeiteasy.readthedocs.io/en/latest/creating-fakes/#explicit-creation-options) to be applied implicitly. ([#402](https://github.com/FakeItEasy/FakeItEasy/issues/402), [#520](https://github.com/FakeItEasy/FakeItEasy/issues/520)):
 
     ```c#
     Priority Priority { get; }
@@ -22,7 +22,7 @@ To avoid this, make `CustomEvent` an `EventHandler<CustomEventArgs>`.
     void BuildOptions(Type typeOfFake, IFakeOptions options);
     ```
 
-* Fakes' methods act the same during fake creation as after. They return the same results, calls to them show up in `MustHaveHappened`, and they are subject to configuration during fake construction via [explicit fake creation options](http://fakeiteasy.readthedocs.org/en/latest/creating-fakes/#explicit-creation-options) or [implicit fake creation options](http://fakeiteasy.readthedocs.org/en/latest/implicit-creation-options). ([#371](https://github.com/FakeItEasy/FakeItEasy/issues/371))
+* Fakes' methods act the same during fake creation as after. They return the same results, calls to them show up in `MustHaveHappened`, and they are subject to configuration during fake construction via [explicit fake creation options](http://fakeiteasy.readthedocs.io/en/latest/creating-fakes/#explicit-creation-options) or [implicit fake creation options](http://fakeiteasy.readthedocs.io/en/latest/implicit-creation-options). ([#371](https://github.com/FakeItEasy/FakeItEasy/issues/371))
 * Fake creation option `OnFakeCreated` has been renamed to `ConfigureFake` to reflect that its effects are active during fake creation ([#454](https://github.com/FakeItEasy/FakeItEasy/issues/454))
 * Fake creation options now have more predictable interactions([#467](https://github.com/FakeItEasy/FakeItEasy/issues/467)):
 * `WithAdditionalAttributes` stacks instead of overriding previous calls
@@ -37,7 +37,7 @@ To avoid this, make `CustomEvent` an `EventHandler<CustomEventArgs>`.
 
 * Unconfigured get properties now return a Dummy, rather than trying to make a Fake first. This matches unconfigured methods' behaviour. ([#156](https://github.com/FakeItEasy/FakeItEasy/issues/156))
 * Unconfigured methods that return `Lazy` or `Task` of a non-Dummyable type now return a concrete `Lazy` or `Task` of the default value for the parameterized type, instead of a Fake `Lazy` or `Task`. ([#560](https://github.com/FakeItEasy/FakeItEasy/issues/560))
-* [Ordered assertions](http://fakeiteasy.readthedocs.org/en/latest/ordered-assertions) are made using a new API. ([#637](https://github.com/FakeItEasy/FakeItEasy/issues/637)):  
+* [Ordered assertions](http://fakeiteasy.readthedocs.io/en/latest/ordered-assertions) are made using a new API. ([#637](https://github.com/FakeItEasy/FakeItEasy/issues/637)):  
 
     ```c#
     A.CallTo(() => unitOfWorkFactory.BeginWork()).MustHaveHappened()
