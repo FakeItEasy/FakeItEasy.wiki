@@ -50,7 +50,7 @@ To avoid this, make `CustomEvent` an `EventHandler<CustomEventArgs>`.
 * The `IHideObjectMembers` API support interface was moved to the `FakeItEasy` namespace. ([#585](https://github.com/FakeItEasy/FakeItEasy/issues/585))
 
 ### Removed from public API
-* .NET 3.5, Silverlight, Windows8, and Windows8.1 support. ([#507](https://github.com/FakeItEasy/FakeItEasy/issues/507))
+* .NET 3.5, Silverlight, Windows8, and Windows8.1 support. ([#217](https://github.com/FakeItEasy/FakeItEasy/issues/217), [#507](https://github.com/FakeItEasy/FakeItEasy/issues/507))
 * `Now` and `Go`, formerly used when raising events. ([#30](https://github.com/FakeItEasy/FakeItEasy/issues/30))
 * `Any`, and `Configure` types. Also the `FakeItEasy.ExtensionSyntax` namespace, which provided `fake.Configure().CallsTo(…)`,
   `fake.CallsTo(…)`. Use `A.CallTo(…)` instead. ([#408](https://github.com/FakeItEasy/FakeItEasy/issues/408), [#410](https://github.com/FakeItEasy/FakeItEasy/issues/410))
