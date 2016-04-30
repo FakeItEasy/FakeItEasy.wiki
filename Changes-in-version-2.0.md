@@ -69,6 +69,7 @@ To avoid this, make `CustomEvent` an `EventHandler<CustomEventArgs>`.
 * Returning the same object on subsequent auto-property `get`s even when the property type is not fakeable - ([#312](https://github.com/FakeItEasy/FakeItEasy/issues/312))
 * No longer throwing `NullReferenceException` when trying to fake a non-virtual generic method method - ([#480](https://github.com/FakeItEasy/FakeItEasy/issues/480))
 * No longer attempting to load Bootstrapper from dynamic assemblies - ([#561](https://github.com/FakeItEasy/FakeItEasy/issues/561))
+* `AssignsOutAndRefParameters` now works properly with faked delegates - ([#677](https://github.com/FakeItEasy/FakeItEasy/issues/677)).
 
 ### New
 * Can now raise events of arbitrary delegate   type. ([#30](https://github.com/FakeItEasy/FakeItEasy/issues/30))
