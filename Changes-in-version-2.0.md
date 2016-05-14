@@ -92,7 +92,7 @@ To avoid this, make `CustomEvent` an `EventHandler<CustomEventArgs>`.
 * [hshilling](https://github.com/hshilling)
 * Igal Tabachnik - [hmemcpy](https://github.com/hmemcpy)
 * Ihar Bury - [IharBury](https://github.com/IharBury)
-* Jamie Humphries [jamiehumphries](https://github.com/jamiehumphries)
+* Jamie Humphries - [jamiehumphries](https://github.com/jamiehumphries)
 * Jimmy Headdon - [jimmyheaddon](https://github.com/jimmyheaddon)
 * Matthias Koch - [matkoch](https://github.com/matkoch)
 * Raph - [galaktor](https://github.com/galaktor)
