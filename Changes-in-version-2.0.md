@@ -1,3 +1,13 @@
+This major release of FakeItEasy comes jam packed with new features, improvements and bug fixes.
+
+Notably, a lot of work has gone into making FakeItEasy 2.0.0 thread-safe, for running tests in parallel, which is the default behavior of some of the latest versions of popular test frameworks such as [xUnit.net](https://xunit.github.io/). We're also excited about the simpler and more powerful API for configuring events. `Now` and `Go` are gone, and you can now raise events of any type (an often requested feature). The API as a whole has been streamlined significantly with many redundant features removed, inappropriate members hidden from Intellisense, and support for legacy platforms (.NET 3.5, Silverlight) removed. For full details of all changes in 2.0, see below.
+
+Oh, we've also created a [Roslyn Analyzer](https://www.nuget.org/packages/FakeItEasy.Analyzer)! The first diagnostic we've added warns you if you've made a call specification, e.g. `A.CallTo(() => foo.Bar())` and then haven't done anything with it, e.g. `.Returns(42)`. Look out for more diagnostics and code fixes to come!
+
+<img src="https://cloud.githubusercontent.com/assets/677704/15441357/b04fc892-1eda-11e6-86a1-e41ecc4348eb.png" height="111" width="756" alt="image">
+
+We hope you enjoy using FakeItEasy 2.x as much as we've enjoyed building it!
+
 ### Changed
 * Raising custom event handler events now require a typeparam (but neither `Now` nor `Go`). ([#30](https://github.com/FakeItEasy/FakeItEasy/issues/30))
   For example:
@@ -84,6 +94,7 @@ To avoid this, make `CustomEvent` an `EventHandler<CustomEventArgs>`.
 * `A<T>.That`, `A<T>.Ignored`, and `A<T>._`, throw an exception when invoked outside of `A.CallTo`. ([#559](https://github.com/FakeItEasy/FakeItEasy/issues/559))
 * Use `A.CallToSet` with the a read-write property to [configure the setter](http://fakeiteasy.readthedocs.io/en/latest/specifying-a-call-to-configure/#specifying-a-call-to-a-property-setter). ([#175](https://github.com/FakeItEasy/FakeItEasy/issues/175))
 * Use `A.CollectionOfDummy<T>()` to create a collection of [dummies](http://fakeiteasy.readthedocs.io/en/latest/dummies/?highlight=dummy#how-to-use-them-in-your-tests). ([#675](https://github.com/FakeItEasy/FakeItEasy/issues/675))
+* (Analyzer) Diagnostic for unused call specification. (#490)
 
 ### With special thanks for contributions to this release from:
 
