@@ -2,7 +2,7 @@ Traditionally we've tried to maintain a frequent stream of small releases with F
 Generally we release a new version when the mood strikes us. Maybe when a significant issue has been fixed, or several smaller ones.
 
 Each production-ready release (basically not a beta) has associated with it a [GitHub Release][releases], 
-a [Milestone][milestones], and a "Release Issue" that serves as a checklist for the release procedure. Generally the GitHub Release, Milestone, and Relase Issue for the next release are all created by build targets while releasing the
+a [Milestone][milestones], and a "Release Issue" that serves as a checklist for the release procedure. Generally the GitHub Release, Milestone, and Relase Issue for the next release are all created by build tasks while releasing the
 current version of FakeItEasy.
 
 ### Release Notes
