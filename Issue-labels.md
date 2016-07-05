@@ -9,11 +9,11 @@ These are descriptive labels which help to manage the list of issues. If you fee
 * **build** - an issue related to the building of FakeItEasy packages from source code
 * **contribution** - the implementation of the issue includes a contribution from a contributor (non-FakeItEasy organisation member). Typically not applied until an issue is closed.
 * **deprecation** - the issue involves the deprecation of existing features.
+* **discussion** - a question about FakeItEasy or an idea for a new feature or change to an existing feature which is open to and/or requires comment and discussion. Sometimes will be replaced with another label (or the issue will be closed) after some investigation.
 * **documentation** - an issue related to documentation of FakeItEasy features or meta information, e.g. website, wiki, contribution guidelines, readme, etc.
 * **duplicate** - the issue is a duplicate of another issue (and should normally be closed).
 * **enhancement** - a new feature or a change to a feature which enhances FakeItEasy.
 * **invalid** - the issue is invalid and has been raised in error.
-* **question** - a question about FakeItEasy or an idea for a new feature or change to an existing feature which is open to and/or requires comment and discussion. sometimes will be replaced with another label (or the issue will be closed) after some investigation.
 * **refactoring** - a technical improvement which does not add any new features or change existing features. This label can be used in addition to other labels if the issue happens to involve a significant amount of refactoring.
 * **removal** - removal of an existing feature. Typically this would also be a **breaking** change.
 * **taken** - the issue has been assigned to a contributor (non-FakeItEasy organisation member).
