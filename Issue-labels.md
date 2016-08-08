@@ -14,6 +14,10 @@ These are descriptive labels which help to manage the list of issues. If you fee
 * **duplicate** - the issue is a duplicate of another issue (and should normally be closed).
 * **enhancement** - a new feature or a change to a feature which enhances FakeItEasy.
 * **invalid** - the issue is invalid and has been raised in error.
+* **on-hold** - the issue is accepted in principle, and would be **ready** to be worked on, except for some interfering
+  factor or condition. Perhaps it's a **breaking** change and we're not ready to make a major release right now (because
+  we'd prefer to batch up a couple of breaking changes so as not to flood the release stream with major versions).
+* **ready** - accepted for development, and could be picked up by someone to work on _right now_
 * **refactoring** - a technical improvement which does not add any new features or change existing features. This label can be used in addition to other labels if the issue happens to involve a significant amount of refactoring.
 * **removal** - removal of an existing feature. Typically this would also be a **breaking** change.
 * **taken** - the issue has been assigned to a contributor (non-FakeItEasy organisation member).
