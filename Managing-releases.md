@@ -34,4 +34,4 @@ When we decide to issue a pre-production release:
 
 [releases]: https://github.com/FakeItEasy/FakeItEasy/releases
 [milestones]: https://github.com/FakeItEasy/FakeItEasy/milestones
-[ci_server]: http://teamcity.codebetter.com/admin/editBuildParams.html?id=buildType:bt929
+[ci_server]: https://ci.appveyor.com/project/FakeItEasy/fakeiteasy/settings
