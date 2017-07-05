@@ -1,14 +1,14 @@
 Traditionally we've tried to maintain a frequent stream of small releases with FakeItEasy, at times getting one out every 3–4 weeks or so, but there's been no strict schedule.
 Generally we release a new version when the mood strikes us. Maybe when a significant issue has been fixed, or several smaller ones.
 
-Each production-ready release (basically not a beta) has associated with it a [GitHub Release][releases], 
-a [Milestone][milestones], and a "Release Issue" that serves as a checklist for the release procedure. Generally the GitHub Release, Milestone, and Relase Issue for the next release are all created by build tasks while releasing the
-current version of FakeItEasy.
+Each production-ready release has associated with it a [GitHub Release][releases], 
+a [Milestone][milestones], and a "Release Checklist Issue" that documents the release procedure. Generally the GitHub Release, Milestone, and Release Checklist Issue for the next release are all while releasing the
+previous version of FakeItEasy.
 
 ### Release Notes
 We maintain release notes as the text of the GitHub Release, which is kept in "Draft" mode until the new package is released. The text will be a list of fixed issues (for both the main package as well as the Analyzer) as well as thanks to any community members who've contributed (code, documentation, issues, significant discussion, whatever) to the release.
 
-Try to update the description of the Release as soon as public-facing issues (e.g. bug fixes, features, or changes, but not refactoring or build improvements) are fixed and ready to be released in the next package. The GitHub release notes will be visible to the public once the package is released and will be referenced by the NuGet package's release notes.
+Try to update the description of the Release as soon as any issues (e.g. bug fixes, features, changes, refactoring, or build improvements) are fixed and ready to be released in the next package. The GitHub release notes will be visible to the public once the package is released and will be referenced by the NuGet package's release notes.
 
 ### Pre-production (beta) releases
 
