@@ -22,15 +22,26 @@ production release's milestone.
 
 When we decide to issue a pre-production release:
 
-- Create the GitHub Release and Release Issue via a build target:
-  ```
-  build.cmd pre_release[beta001]
-  ```
+- Create the GitHub Release and Release Issue. Currently we have no helper tasks for this, and it must be done manually. 
+  Here's a template for the release checklist issue:
 
-  The release suffix (`beta001` above) is required.
-- Change `VERSION_SUFFIX` on the [CI Server][ci_server] to the matching version suffix
-- Develop as normal, using the production release's milestone, and when the pre-production release is ready to go public,
-  follow the checklist in its Release Issue.
+  ```
+    Can be labelled **ready** when all other issues destined for this release are done.
+    
+    - [ ] ~~run code analysis in VS in *Release* mode and address all coding and style violations (send a regular PR which must be merged before continuing)~~
+    - [ ] ensure completeness of draft [release notes](https://github.com/FakeItEasy/FakeItEasy/releases), including non-owner contributors, if any
+    - [ ] rename the draft `vNext` release to x.y.z-beta001 (or whatever)
+    - [ ] create a new draft `vNext` release to replace the old one
+    - [ ] tag develop with x.y.z-beta001 and push to upstream. This will push the nupkgs to [nuget.org](https://www.nuget.org/profiles/FakeItEasy)
+    - [ ] de-list pre-release or superseded buggy NuGet packages if present
+    - [ ] attach all nupkgs from the [tagged build](https://ci.appveyor.com/project/FakeItEasy/fakeiteasy/history) to the GitHub Release
+    - [ ] publish the GitHub release
+    - [ ] tweet, mentioning contributors, and post link as comment here for easy retweeting ;-)
+    - [ ] post tweet in [Gitter](https://gitter.im/FakeItEasy/FakeItEasy)
+    - [ ] close this issue
+  ```
+- Label the release checklist issue with **build** and **documentation**.
+- Attach the release checklist issue to the (production) milestone.
 
 [releases]: https://github.com/FakeItEasy/FakeItEasy/releases
 [milestones]: https://github.com/FakeItEasy/FakeItEasy/milestones
