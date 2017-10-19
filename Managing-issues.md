@@ -1,6 +1,6 @@
 ### Issue labels
 
-As soon as possible after an issue is created, it should be assigned a proper priority (see Priorities below), as well as appropriate [[general labels|Issue labels#general]]. As the issue progresses, the labels should be kept up to date to reflect any insights gained. An issue must have appropriate labels assigned before it can be moved into the **in-progress** state.
+As soon as possible after an issue is created, it should be assigned a proper priority (see [[Priorities|Managing issues#priorities]] below), as well as appropriate [[general labels|Issue labels#general]]. As the issue progresses, the labels should be kept up to date to reflect any insights gained. An issue must have appropriate labels assigned before it can be moved into the **in-progress** state.
 
 Although GitHub provides a history of label changes, the reasons it can't say _why_ a label changed. When it's not obvious from preceding discussion or standard workflows, do add a comment to the issue recording why a label is changed.
 
