@@ -20,7 +20,7 @@ If a contributor has been assigned an issue and becomes unresponsive then the **
 
 ### Milestones
 
-A milestone relates directly to a release. As soon as an issue is moved into **in-progress** it should be added to the next milestone in the assumption that it will form part of that release. Note that this should only be done for issues which will form part of the release notes for that milestone. Issues which are of internal concern only, e.g. refactoring, build improvements, documentation (outside of code), etc. do not form part of the release notes for a package and therefore do not form part of a milestone.
+A milestone relates directly to a release. As soon as an issue is moved into **in-progress** it should be added to the next milestone in the assumption that it will form part of that release.
 
 ### Completing issues
 Once an issue has been closed as completed (often by a pull request), thank any contributors. Ensure that the issue has been added to the appropriate milestone and [[update the draft release notes|Managing-releases#release-notes]].
