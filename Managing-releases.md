@@ -4,6 +4,16 @@ Generally we release a new version when the mood strikes us. Maybe when communit
 Each production-ready release has associated with it a [GitHub Release][releases], 
 a [Milestone][milestones], and a "Release Checklist Issue" that documents the release procedure. The GitHub Release, Milestone, and Release Checklist Issue for the next release all exist during development of a release (with the special version tag "vNext" used in titles in place of an actual version). As part of the release procedure (defined by the Release Checklist Issue) `tools\prepare_release.cmd` is invoked to update the titles of these items, as well as to create new items for the next release.
 
+#### Support branches
+
+In general, our goal is to maintain a single active branch, with features and bug fixes being added to the "minor release train". However, when we're in the middle of a major release, we may want to issue hot fixes or even minor releases in the "old" branch. In that case, we would create a branch named by the old major version plus the word "support, e.g. "5-support". In this situation we need a new set of release artifacts (release, milestone, checklist issue), which can be created by invoking prepare_release, telling it to fork a new set of artifacts from the existing ones. Like
+
+```
+tools\prepare_release fork 5.vNext vNext
+```
+
+And subsequent releases on the support branch would be made via the command `tools\prepare_release next 5.7.2 5.vNext`.
+Once a support branch is obsolete, close and/or delete the final unused milestone, release, and checklist issue.
 
 ### Release Notes
 We maintain release notes as the text of the GitHub Release, which is kept in "Draft" mode until the new package is released. The text will be a list of fixed issues (for both the main package as well as the Analyzer) as well as thanks to any community members who've contributed (code, documentation, issues, significant discussion, whatever) to the release.
