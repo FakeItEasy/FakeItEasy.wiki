@@ -6,7 +6,7 @@ a [Milestone][milestones], and a "Release Checklist Issue" that documents the re
 
 #### Support branches
 
-In general, our goal is to maintain a single active branch, with features and bug fixes being added to the "minor release train". However, when we're in the middle of a major release, we may want to issue hot fixes or even minor releases in the "old" branch. In that case, we would create a branch named by the old major version plus the word "support, e.g. "5-support". In this situation we need a new set of release artifacts (release, milestone, checklist issue), which can be created by invoking prepare_release, telling it to fork a new set of artifacts from the existing ones. Like
+In general, our goal is to maintain a single active branch, with features and bug fixes being added to the "minor release train". However, when we're in the middle of a major release, we may want to issue hot fixes or even minor releases in the "old" branch. In that case, we would create a branch named by the old major version plus the word "support, e.g. "support/5.x". In this situation we need a new set of release artifacts (release, milestone, checklist issue), which can be created by invoking prepare_release, telling it to fork a new set of artifacts from the existing ones. Like
 
 ```
 tools\prepare_release fork 5.vNext vNext
