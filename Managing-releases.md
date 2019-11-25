@@ -15,6 +15,23 @@ tools\prepare_release fork 5.vNext vNext
 And subsequent releases on the support branch would be made via the command `tools\prepare_release next 5.7.2 5.vNext`.
 Once a support branch is obsolete, close and/or delete the final unused milestone, release, and checklist issue.
 
+#### Merging support releases into master
+
+After releasing a support version (essentially anything off a support/xxx branch), it should be merged into master using the following script:
+
+```powershell
+# Get the latest master and tags from upstream
+❯ git fetch --tags upstream master
+
+# Create a branch in which to perform the merge:
+❯ git checkout -b merge-5.7.2 upstream/master
+
+# Merge the tag
+❯ git merge 5.7.2
+
+# Push and create a pull request…
+```
+
 ### Release Notes
 We maintain release notes as the text of the GitHub Release, which is kept in "Draft" mode until the new package is released. The text will be a list of fixed issues (for both the main package as well as the Analyzer) as well as thanks to any community members who've contributed (code, documentation, issues, significant discussion, whatever) to the release.
 
