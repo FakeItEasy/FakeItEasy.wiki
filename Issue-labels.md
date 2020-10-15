@@ -18,7 +18,7 @@ These are descriptive labels which help to manage the list of issues. If you fee
     to-be-deprecated feature.
 
 * 💬 **discussion** - a question about FakeItEasy or an idea for a new feature or change to an existing feature which is open to and/or requires comment and discussion. Sometimes will be replaced with another label (or the issue will be closed) after some investigation.
-* **documentation** - an issue related to documentation of FakeItEasy features or meta information, e.g. website, wiki, contribution guidelines, readme, etc.
+* 📚 **documentation** - an issue related to documentation of FakeItEasy features or meta information, e.g. website, wiki, contribution guidelines, readme, etc.
 * ♊ **duplicate** - the issue is a duplicate of another issue (and should normally be closed).
 * 🚀 **enhancement** - a new feature or a change to a feature which enhances FakeItEasy.
 * 🥇  **first-time** - the work was performed by a first-time contributor to FakeItEasy.
@@ -29,7 +29,7 @@ These are descriptive labels which help to manage the list of issues. If you fee
 * ✂️ **removal** - removal of an existing feature. Typically this would also be a **breaking** change, and would be preceded by a formal
     **deprecation** of the feature
 * 👷🏻 **taken** - the issue has been assigned to a contributor (non-FakeItEasy organisation member).
-* **up-for-grabs** - used to communicate low hanging fruit to potential contributors. Curated by [Up For Grabs](http://up-for-grabs.net/).
+* 🔓 **up-for-grabs** - used to communicate low hanging fruit to potential contributors. Curated by [Up For Grabs](http://up-for-grabs.net/).
 * 🚫 **wontfix** - the issue has been recognised but the coordinators have decided that it will not be implemented.
 
 ### Priority
