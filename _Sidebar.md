@@ -1,7 +1,7 @@
 ### Users
 
-* [Quickstart](http://fakeiteasy.readthedocs.org/en/latest/quickstart/#quickstart)
-* [Documentation](http://fakeiteasy.readthedocs.org/)
+* [Quickstart](https://fakeiteasy.github.io/docs/stable/quickstart/)
+* [Documentation](https://fakeiteasy.github.io/docs/)
 
 ***
 
