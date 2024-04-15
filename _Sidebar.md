@@ -7,7 +7,6 @@
 
 ### [[Contributors|Contributing]]
 * [[Issue labels]]
-* [[Waffle]]
 * [[Milestones]]
 
 ***
