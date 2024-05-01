@@ -4,12 +4,6 @@ As soon as possible after an issue is created, it should be assigned a proper pr
 
 Although GitHub provides a history of label changes, the reasons it can't say _why_ a label changed. When it's not obvious from preceding discussion or standard workflows, do add a comment to the issue recording why a label is changed.
 
-### Priorities
-
-Issues should default to priority level 2 (label **P2**). If an issue is judged to be important, e.g. a major bug, a new feature with great value, etc. then it should be promoted to **P1**. An issue which is a nice to have but less important than others should be demoted to **P3**. If there are very few **P2** issues open then issues may be selectively promoted from **P3** to **P2**.
-
-Generally, higher priority issues should be addressed before lower priority issues.
-
 ### Assignment
 
 If an owner decides to work on an issue then they can assign themselves to it. This should usually be done in conjunction with moving the issue from **ready** to **in-progress**.
